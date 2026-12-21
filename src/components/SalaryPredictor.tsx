@@ -120,7 +120,7 @@ export function SalaryPredictor({
 
       const estimatedRange = `${formatSalaryValue(trajectory.min, trajectory.currencyUnit)} – ${formatSalaryValue(trajectory.max, trajectory.currencyUnit)} ${unitSuffix}`;
 
-      const res = await fetch('/api/ai/salary-forecast', {
+      const res = await fetch('api/ai/salary-forecast', {
         method: 'POST',
         headers: {'Content-Type': 'application/json'},
         body: JSON.stringify({

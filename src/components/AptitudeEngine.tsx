@@ -107,7 +107,7 @@ export function AptitudeEngine({
 
     setLoadingAi(true);
     try {
-      const res = await fetch('/api/ai/psychometric-report', {
+      const res = await fetch('api/ai/psychometric-report', {
         method: 'POST',
         headers: {'Content-Type': 'application/json'},
         body: JSON.stringify({

@@ -92,7 +92,7 @@ export function CareerCompareRoadmap({
     setLoadingRoadmap(true);
     setRoadmapError(null);
     try {
-      const res = await fetch('/api/ai/roadmap', {
+      const res = await fetch('api/ai/roadmap', {
         method: 'POST',
         headers: {'Content-Type': 'application/json'},
         body: JSON.stringify({

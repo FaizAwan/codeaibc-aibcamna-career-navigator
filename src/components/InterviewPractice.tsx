@@ -159,7 +159,7 @@ export function InterviewPractice({
     setErrorMsg(null);
     setFeedback(null);
     try {
-      const res = await fetch('/api/ai/interview-coach', {
+      const res = await fetch('api/ai/interview-coach', {
         method: 'POST',
         headers: {'Content-Type': 'application/json'},
         body: JSON.stringify({
@@ -198,7 +198,7 @@ export function InterviewPractice({
     setErrorMsg(null);
     setTimerRunning(false);
     try {
-      const res = await fetch('/api/ai/interview-coach', {
+      const res = await fetch('api/ai/interview-coach', {
         method: 'POST',
         headers: {'Content-Type': 'application/json'},
         body: JSON.stringify({

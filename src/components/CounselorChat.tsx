@@ -99,7 +99,7 @@ export function CounselorChat({
       CAREER_PROFILES.find((c) => c.id === profile.targetCareerId)?.title ?? 'Software Engineering';
 
     try {
-      const res = await fetch('/api/ai/counselor', {
+      const res = await fetch('api/ai/counselor', {
         method: 'POST',
         headers: {'Content-Type': 'application/json'},
         body: JSON.stringify({

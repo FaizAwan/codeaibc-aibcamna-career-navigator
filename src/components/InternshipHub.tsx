@@ -103,7 +103,7 @@ export function InternshipHub({
         INTERNSHIP_OPPORTUNITIES.find((i) => i.id === selectedProgramId) ??
         INTERNSHIP_OPPORTUNITIES[0];
 
-      const res = await fetch('/api/ai/internship-plan', {
+      const res = await fetch('api/ai/internship-plan', {
         method: 'POST',
         headers: {'Content-Type': 'application/json'},
         body: JSON.stringify({
